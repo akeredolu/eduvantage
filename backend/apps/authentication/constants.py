@@ -1,0 +1,8 @@
+SESSION_BROWSER = 0
+SESSION_REMEMBER_ME = 60 * 60 * 24 * 30  # 30 days in seconds
+
+MAX_LOGIN_ATTEMPTS = 5
+LOCKOUT_MINUTES = 15
+
+LOGIN_REDIRECT_URL = "dashboard"
+LOGOUT_REDIRECT_URL = "authentication:login"

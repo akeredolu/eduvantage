@@ -1,0 +1,13 @@
+# apps/authentication/apps.py
+
+from django.apps import AppConfig
+
+
+class AuthenticationConfig(AppConfig):
+    default_auto_field = "django.db.models.BigAutoField"
+    name = "apps.authentication"
+
+    def ready(self):
+        from .listeners import register_authentication_listeners
+
+        register_authentication_listeners()
